@@ -4,7 +4,7 @@
   "name": "Claude Code",
   "description": "Anthropic's coding agent for the terminal.",
   "version": "2.1.337",
-  "image": "ghcr.io/containerpak/claude-code@sha256:f19024768c6b6d651c4fcba2e6a667cf4fa030075706dd5a551db7e9946548c6",
+  "image": "ghcr.io/containerpak/claude-code@sha256:df7947508929de1e6ded7ba4cbdebd36ced6798a0224b0156e3e01c0087f91eb",
   "runtime_sources": [
     {
       "name": "claude-code-linux-x64-2.1.337.tgz",
