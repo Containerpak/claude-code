@@ -3,22 +3,22 @@
   "manifest_version": "3.0",
   "name": "Claude Code",
   "description": "Anthropic's coding agent for the terminal.",
-  "version": "2.1.337",
+  "version": "2.1.341",
   "image": "ghcr.io/containerpak/claude-code@sha256:df7947508929de1e6ded7ba4cbdebd36ced6798a0224b0156e3e01c0087f91eb",
   "runtime_sources": [
     {
-      "name": "claude-code-linux-x64-2.1.337.tgz",
-      "url": "https://registry.npmjs.org/@anthropic-ai/claude-code-linux-x64/-/claude-code-linux-x64-2.1.337.tgz",
-      "sha256": "707ad7e061a871d06bb8bc6ef2d0b8ea9b75402b106bfc31fae0b3e0806740e9",
-      "size": 196161336,
+      "name": "claude-code-linux-x64-2.1.341.tgz",
+      "url": "https://registry.npmjs.org/@anthropic-ai/claude-code-linux-x64/-/claude-code-linux-x64-2.1.341.tgz",
+      "sha256": "e2fe8660f0e4724317fb08cfd66c90de8c6fd1b1885710ec43e11b308b210365",
+      "size": 152620353,
       "installer": "tar",
       "architecture": "amd64"
     },
     {
-      "name": "claude-code-linux-arm64-2.1.337.tgz",
-      "url": "https://registry.npmjs.org/@anthropic-ai/claude-code-linux-arm64/-/claude-code-linux-arm64-2.1.337.tgz",
-      "sha256": "1911387cdcd5fa7ee40caa97705884d17e82e9f4f9dd7d7c94daea83eafcd20c",
-      "size": 194088942,
+      "name": "claude-code-linux-arm64-2.1.341.tgz",
+      "url": "https://registry.npmjs.org/@anthropic-ai/claude-code-linux-arm64/-/claude-code-linux-arm64-2.1.341.tgz",
+      "sha256": "d7845203e07d7121e17eaa5a00f04e5009d1339a51df973fb3f6cc8370aaec14",
+      "size": 156638641,
       "installer": "tar",
       "architecture": "arm64"
     }
